@@ -1,0 +1,85 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,Nguyen_Van_An_ngap.mp4,file,danh_tinh_ten,cao,Ô 2,Tên người chưa giả danh hóa
+hoso,cab_2252.mp4,ghi_chu,danh_tinh_gps,cao,Ô 2,Tọa độ GPS chưa loại bỏ
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,Chưa có consent_id cho dữ liệu real
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C021: trang_thai=da_rut
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C021: trang_thai=da_rut
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C045: nguoi_tick
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,C001: person_id phiếu khác manifest
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C045: nguoi_tick
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C021: trang_thai=da_rut
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C026: rut_lai
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C021: trang_thai=da_rut
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C026: rut_lai
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C045: nguoi_tick
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C026: rut_lai
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C045: nguoi_tick
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C026: rut_lai
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,Chưa có consent_id cho dữ liệu real
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C021: trang_thai=da_rut
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,C026: rut_lai
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong test
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong test
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm trong test
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,Cùng người có dữ liệu ở train và test
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 1,7/10 clip real
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,0/10 clip real
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,8/10 clip real
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,dòng 3: yawn lệch nhãn mouth
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,"mouth=yawn, thiếu yawn phủ ít nhất một nửa"
+dms,cab_1002,120-269,frame_thieu_su_kien,cao,DMS,"gaze=phone, thiếu phone phủ ít nhất một nửa"
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,"eye=closed, thiếu eyes_closed phủ ít nhất một nửa"
+dms,cab_1004,300,gia_tri_khong_hop_le,cao,DMS,gaze=
+dms,cab_1004,301,gia_tri_khong_hop_le,cao,DMS,gaze=
+dms,cab_1004,302,gia_tri_khong_hop_le,cao,DMS,gaze=
+dms,cab_1004,303,gia_tri_khong_hop_le,cao,DMS,gaze=
+dms,cab_1004,304,gia_tri_khong_hop_le,cao,DMS,gaze=
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,dòng 6: eyes_closed lệch nhãn eye
+dms,cab_1005,141-146,su_kien_vs_frame,cao,DMS,dòng 8: eyes_closed lệch nhãn eye
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,dòng 10: eyes_closed lệch nhãn eye
+dms,cab_1007,156-185,chong_lan,cao,DMS,eyes_closed: dòng 9 và 10
+dms,cab_1003,154-171,ear_vs_nhan,cao,Bài 3 × DMS,"mattrai: eye=open, EAR < 45% trung vị mở 0.210; xem nhãn và điểm"
+dms,cab_1004,92-109,ear_vs_nhan,cao,Bài 3 × DMS,"mattrai: eye=open, EAR < 45% trung vị mở 0.298; xem nhãn và điểm"
+dms,cab_1004,92-109,ear_vs_nhan,cao,Bài 3 × DMS,"matphai: eye=open, EAR < 45% trung vị mở 0.303; xem nhãn và điểm"
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,"group=F1, longmaytrai/longmayphai đảo theo ảnh; group=F1, mattrai/matphai đảo theo ảnh"
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,"group=F1, ID lặp: [20]"
+dms,cab_1006,20-80,thieu_skeleton,cao,Bài 3,"group=F1, thiếu longmayphai"
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,"group=F1, Occluded và Outside cùng bật"
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,person belt=fastened ghế S2 thiếu mặt nạ diagonal
+oms,19,ann=131;132,mat_na_trung,cao,Bài 2,giao / diện tích nhỏ hơn = 91.6% > 30%
+oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,mặt nạ ann=146 chứa cổ tay Visible [10] của person ann=145
+oms,33,ann=219,thieu_mat_na,cao,Bài 2,person belt=fastened ghế S5 thiếu mặt nạ diagonal
+oms,38,ann=246,thieu_mat_na,cao,Bài 2,person belt=fastened ghế S4 thiếu mặt nạ diagonal
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,"vai/hông không theo trái ảnh: [(6, 7), (12, 13)]; không kiểm cổ tay khoanh"
+oms,26,ann=180,pose_occ_out,cao,Bài 4,Occluded + Outside: [14]
+oms,28,ann=194,pose_thieu_scope,cao,Bài 4,"còn mốc đầu, chỉ 5 điểm Visible; thiếu UNCERTAIN_SCOPE"
+oms,31,ann=206,thieu_pose,cao,Bài 4,person không có skeleton pose
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps_nang_cao,cao,Ô 2,Cặp tọa độ chưa loại bỏ
+hoso,tran.thi.binh_dms03.mp4,file,danh_tinh_ten_nang_cao,cao,Ô 2,Tên dạng chấm/gạch dưới chưa giả danh
+hoso,cab_2276.mp4,ghi_chu,danh_tinh_bien_so,cao,Ô 2,Biển số chưa giả danh
+dms,cab_1003,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-03: kỳ vọng eyes_closed=2, đã gán {'eyes_closed': 1}"
+dms,cab_1005,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-05: kỳ vọng -, đã gán {'eyes_closed': 1}"
+dms,cab_1007,,lech_kich_ban,tb,Ô 1 × DMS,"DMS-07: kỳ vọng eyes_closed=1, đã gán {'eyes_closed': 2}"
+dms,cab_1008,126-173,mar_vs_nhan,tb,Bài 3 × DMS,"MAR >= 0.6 ít nhất 10 frame; ngưỡng gợi ý, phân biệt nói/ngáp bằng video"
+oms,3,ann=18,seat_theo_hong,tb,Bài 4,"hông (640.4,319.1) thuộc S4, nhãn S5"
+oms,10,ann=63,ghe_tre_khong_tre,thap,Bài 1,không có nhãn trẻ trong child_seat; xem ảnh phân biệt ghế trống với thiếu nhãn
+oms,15,ann=107,seat_theo_hong,tb,Bài 4,"hông (638.2,319.6) thuộc S4, nhãn S5"
+oms,15,ann=106;107,ghe_tre_lech,tb,Bài 1,person nằm trong box child_seat nhưng khác seat
+oms,18,ann=128,ghe_tre_khong_tre,thap,Bài 1,không có nhãn trẻ trong child_seat; xem ảnh phân biệt ghế trống với thiếu nhãn
+oms,31,ann=206,belt_khong_can_cu,tb,Bài 1,belt=fastened nhưng không đủ hai vai Visible; kiểm ảnh và cân nhắc unknown
+oms,33,ann=219,belt_khong_can_cu,tb,Bài 1,belt=fastened nhưng không đủ hai vai Visible; kiểm ảnh và cân nhắc unknown
+oms,36,ann=237,ghe_tre_khong_tre,thap,Bài 1,không có nhãn trẻ trong child_seat; xem ảnh phân biệt ghế trống với thiếu nhãn
+oms,37,ann=242,ghe_tre_khong_tre,thap,Bài 1,không có nhãn trẻ trong child_seat; xem ảnh phân biệt ghế trống với thiếu nhãn
+oms,38,ann=246,seat_theo_hong,tb,Bài 4,"hông (958.8,319.4) thuộc S3, nhãn S4"
+oms,39,ann=257,ghe_tre_khong_tre,thap,Bài 1,không có nhãn trẻ trong child_seat; xem ảnh phân biệt ghế trống với thiếu nhãn
+dms,cab_1001,180-181,nhay_diem,tb,Bài 3,điểm dịch >10% bề rộng mặt so frame trước
+dms,cab_1002,30-30,nhay_diem,tb,Bài 3,điểm dịch >10% bề rộng mặt so frame trước
+dms,cab_1002,61-61,nhay_diem,tb,Bài 3,điểm dịch >10% bề rộng mặt so frame trước
+dms,cab_1006,122-188,thu_tu_doc,thap,Bài 3,không theo mắt < mũi < miệng; mặt ngửa có thể hợp lệ
+dms,cab_1007,90-90,diem_ngoai_hop,tb,Bài 3,point_id=[11]
+dms,cab_1007,90-91,nhay_diem,tb,Bài 3,điểm dịch >10% bề rộng mặt so frame trước
