@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,1,Chưa có bằng chứng thực hành Day 16 trong phiên làm bài Day 23.,Đọc lại yêu cầu thu thập và lập danh sách nguồn giả danh hóa trước Day 24.
+Synthetic & domain gap,Day 17–18,1,Chưa có bằng chứng tạo synthetic Day 17–18 trong phiên này.,Ôn domain gap và nêu hai giới hạn của synthetic trước Day 24.
+Pipeline & active learning,Day 19,1,Chưa có bằng chứng pipeline hay active learning Day 19 trong phiên này.,"Vẽ lại vòng phát hiện lỗi, chọn mẫu và kiểm chéo trước Day 24."
+Road elements & SVM,Day 20,1,Chưa có bằng chứng bài Road elements hoặc SVM Day 20 trong phiên này.,Chạy lại bài SVM đã học và giải thích precision/recall trước Day 24.
+Gán nhãn DMS & OMS,Day 21–22,2,"Đã viết kiểm OMS Bài 1/2/4 và mở ảnh CAB-B01 số 19, 33, 38; ca 33 cần sửa belt, ca 38 cần sửa seat.",Kiểm thêm ảnh ngoài cờ và đối chiếu guideline dây/pose trước Day 24.
+"Cabin: thu, đồng ý, script QC",Day 23,2,Đã hoàn thành TODO 6/7 và OMS nâng cao; 12 ca kiểm inline và 8 kiểm thử sẵn có đạt.,Đối chiếu issue nhóm với report tái tạo và tải Ô 5 lên mục riêng LMS trước hạn Day 24.

@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,1,Chưa có bằng chứng thực hành nội dung này trong phiên làm bài Day 23.,Lập một yêu cầu thu dữ liệu và giải thích tiêu chí chọn mẫu.
+Synthetic & domain gap,Day 17–18,1,Chưa có bằng chứng thực hành nội dung này trong phiên làm bài Day 23.,So sánh một ô phủ dữ liệu thật với synthetic và ghi nguy cơ domain gap.
+Pipeline & active learning,Day 19,1,Chưa có bằng chứng thực hành nội dung này trong phiên làm bài Day 23.,Vẽ lại bước người kiểm phản hồi vào pipeline active learning bằng ví dụ của lab.
+Road elements & SVM,Day 20,1,Chưa có bằng chứng thực hành nội dung này trong phiên làm bài Day 23.,Ôn SVM và làm một ví dụ phân loại road elements có bằng chứng.
+Gán nhãn DMS & OMS,Day 21–22,2,Đã viết kiểm tra cấu trúc landmark và EAR; chưa tự xác nhận ảnh/video trong phần việc cá nhân.,Mở các đoạn EAR được cờ và xác nhận nhãn mắt hay tọa độ sai.
+"Cabin: thu, đồng ý, script QC",Day 23,2,"Đã hoàn thành TODO-3/4/5, 10 assertion sự kiện và 10 bộ thử EAR trong bộ nhớ.",Đối chiếu báo cáo tái tạo với issue và nộp riêng Ô 5 qua LMS.
