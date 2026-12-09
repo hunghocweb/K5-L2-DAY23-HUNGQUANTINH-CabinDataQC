@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,1,"Chưa có bài thực hành Day 16 trong phiên này; mới đề xuất bù ô phủ I-030.","Lập kế hoạch bù ít nhất 10 clip real khau_trang × nang_gat kèm điều kiện thu và đồng ý."
+Synthetic & domain gap,Day 17–18,2,"TODO-1/2 bỏ cờ thiếu phiếu synthetic và phát hiện syn_0001/0002/0003 ở test.","Kiểm lại tập test sau khi loại synthetic; giải thích giới hạn domain gap bằng một ví dụ."
+Pipeline & active learning,Day 19,1,"Chưa có bằng chứng hoàn thành pipeline hay active learning Day 19.","Vẽ lại bước quét–xác nhận–sửa–quét lại và chọn mẫu ngoài cờ rộng hơn."
+Road elements & SVM,Day 20,1,"Chưa thực hiện bài SVM hay road elements trong phiên này.","Chạy lại bài Day 20 và lưu kết quả cùng giải thích một ca phân loại sai."
+Gán nhãn DMS & OMS,Day 21–22,2,"Đã mở 24 ảnh minh chứng và đối chiếu I-001 đến I-022; phân biệt sửa điểm với sửa nhãn.","Xem liên tục các đoạn EAR/MAR được chọn và xác nhận ranh giới hành vi trước chỉnh."
+"Cabin: thu, đồng ý, script QC",Day 23,2,"TODO-1/2 cùng script tích hợp đạt precision 86.67% recall 100% trên lô luyện; 36 issue và Ô 4 Hold.","Rà toàn 29 cờ hồ sơ và kiểm lại điều kiện Release sau xử lý phiếu/chia tập/nhãn."
